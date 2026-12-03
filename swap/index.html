@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SWAP: daily soil water potential at 9 km over the conterminous United States from SMAP soil moisture. AGU26 poster H41M-1178, data, code and references.">
+  <title>SWAP — Daily Soil Water Potential at 9 km (AGU26 H41M-1178)</title>
+  <style>
+    :root {
+      --text: #222222;
+      --muted: #595959;
+      --accent: #1d3c34;
+      --rule: #d9d9d9;
+      --bg: #ffffff;
+      --link: #0b4f8a;
+    }
+    * { box-sizing: border-box; }
+    html { font-size: 17px; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.5;
+    }
+    a { color: var(--link); overflow-wrap: anywhere; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 32px 16px 64px; }
+    header { border-bottom: 2px solid var(--accent); padding-bottom: 16px; margin-bottom: 24px; }
+    h1 { font-size: 1.7rem; margin: 0 0 8px; font-weight: 600; line-height: 1.25; }
+    .meta { color: var(--muted); font-size: 0.95rem; margin: 0 0 6px; }
+    h2 {
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--accent); border-bottom: 1px solid var(--rule);
+      padding-bottom: 4px; margin: 36px 0 14px;
+    }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    ol.refs { padding-left: 26px; }
+    ol.refs li { margin-bottom: 10px; }
+    footer { margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Daily Soil Water Potential at 9 km Over the Conterminous United States From Remotely Sensed Soil Moisture</h1>
+  <p class="meta">AGU Annual Meeting 2026, poster H41M-1178. Thursday 10 December 2026, 08:30–12:00 PST, Moscone Center Halls ABC.</p>
+  <p class="meta">David Ketchum, Ashley Ballantyne, Kim Novick, Marcel G. Schaap, Zachary Hoylman, Kelsey Jencso, Daniel Beverly, Alex Crookshanks, Max Crookshanks, Arthur Endsley, Trevor Gress, Xiangmin Sun, Julia Green</p>
+</header>
+
+<main>
+
+<section>
+<h2>Data</h2>
+<p>SWAP-L3 and SWAP-L4: daily soil water potential over the conterminous United States on the 9 km EASE-Grid 2.0, April 2015 through August 2026, as CF-1.10 NetCDF-4 annual files (about 4.5 GB).</p>
+<p>Zenodo: <!-- ZENODO_DOI -->DOI to be posted here before the meeting.</p>
+</section>
+
+<section>
+<h2>Code</h2>
+<p>All code used to reproduce this project is in the swapstress Python package: <a href="https://github.com/dgketchum/swap-stress">github.com/dgketchum/swap-stress</a>.</p>
+</section>
+
+<section>
+<h2>Poster</h2>
+<p><a href="poster.pdf">Poster PDF</a></p>
+</section>
+
+<section>
+<h2>References</h2>
+<ol class="refs">
+<li>Novick, K. A. et al. Confronting the water potential information gap. Nat. Geosci. 15, 158–164 (2022). <a href="https://doi.org/10.1038/s41561-022-00909-2">doi.org/10.1038/s41561-022-00909-2</a></li>
+<li>Hillel, D. Environmental Soil Physics (Academic Press, San Diego, 1998).</li>
+<li>Zhang, Y. &amp; Schaap, M. G. Weighted recalibration of the Rosetta pedotransfer model with improved estimates of hydraulic parameter distributions and summary statistics (Rosetta3). J. Hydrol. 547, 39–53 (2017). <a href="https://doi.org/10.1016/j.jhydrol.2017.01.004">doi.org/10.1016/j.jhydrol.2017.01.004</a></li>
+<li>Meinshausen, N. Quantile regression forests. J. Mach. Learn. Res. 7, 983–999 (2006). <a href="https://jmlr.org/papers/v7/meinshausen06a.html">jmlr.org/papers/v7/meinshausen06a.html</a></li>
+<li>O'Neill, P. E. et al. SMAP Enhanced L3 Radiometer Global and Polar Grid Daily 9 km EASE-Grid Soil Moisture, Version 6. NASA National Snow and Ice Data Center Distributed Active Archive Center (2023). <a href="https://doi.org/10.5067/M20OXIZHY3RJ">doi.org/10.5067/M20OXIZHY3RJ</a></li>
+<li>Reichle, R. H. et al. SMAP L4 Global 3-hourly 9 km EASE-Grid Surface and Root Zone Soil Moisture Geophysical Data, Version 8. NASA National Snow and Ice Data Center Distributed Active Archive Center (2025). <a href="https://doi.org/10.5067/T5RUATAQREF8">doi.org/10.5067/T5RUATAQREF8</a></li>
+<li>Gupta, S. et al. Global Soil Hydraulic Properties dataset based on legacy site observations and robust parameterization. Sci. Data 9, 444 (2022). <a href="https://doi.org/10.1038/s41597-022-01481-5">doi.org/10.1038/s41597-022-01481-5</a></li>
+<li>Soil Survey Staff. National Cooperative Soil Survey Soil Characterization Database. USDA Natural Resources Conservation Service (2025). <a href="https://ncsslabdatamart.sc.egov.usda.gov/">ncsslabdatamart.sc.egov.usda.gov/</a></li>
+<li>Montana Climate Office. Montana Mesonet. University of Montana (2025). <a href="https://climate.umt.edu/mesonet/">climate.umt.edu/mesonet/</a></li>
+<li>Regional Ecosystem Soil Hydraulics. ReESH: Regional Ecosystem Soil Hydraulics Project. Zenodo (2026). <a href="https://zenodo.org/communities/reesh/">zenodo.org/communities/reesh/</a></li>
+<li>Louisiana Climate and Digital Ag Network. LaCADIAN station data. Louisiana State University AgCenter (2026). <a href="https://www.lsuagcenter.com/portals/our_offices/departments/spess/lacadian">www.lsuagcenter.com/portals/our_offices/departments/spess/lacadian</a></li>
+<li>Roberts, D. R. et al. Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. Ecography 40, 913–929 (2017). <a href="https://doi.org/10.1111/ecog.02881">doi.org/10.1111/ecog.02881</a></li>
+<li>Schaap, M. G., Zhang, Y. &amp; Rasmussen, C. Soil hydraulic property maps for the contiguous United States at 100-m resolution and seven depths: Code design and preliminary results. Vadose Zone J. 23, e20377 (2024). <a href="https://doi.org/10.1002/vzj2.20377">doi.org/10.1002/vzj2.20377</a></li>
+<li>Chaney, N. W. et al. POLARIS soil properties: 30-m probabilistic maps of soil properties over the contiguous United States. Water Resour. Res. 55, 2916–2938 (2019). <a href="https://doi.org/10.1029/2018WR022797">doi.org/10.1029/2018WR022797</a></li>
+<li>Brodzik, M. J., Billingsley, B., Haran, T., Raup, B. &amp; Savoie, M. H. EASE-Grid 2.0: Incremental but significant improvements for Earth-gridded data sets. ISPRS Int. J. Geo-Inf. 1, 32–45 (2012). <a href="https://doi.org/10.3390/ijgi1010032">doi.org/10.3390/ijgi1010032</a></li>
+</ol>
+</section>
+
+<section>
+<h2>Funding</h2>
+<p>This research was funded by the National Aeronautics and Space Administration Soil Moisture Active Passive Science Team program under Grant No. 80NSSC25K7054.</p>
+</section>
+
+</main>
+
+<footer>
+  <p>Last updated December 2026.</p>
+</footer>
+
+</div>
+</body>
+</html>
