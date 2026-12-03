@@ -7,12 +7,13 @@
   <title>SWAP — Daily Soil Water Potential at 9 km (AGU26 H41M-1178)</title>
   <style>
     :root {
-      --text: #222222;
-      --muted: #595959;
-      --accent: #1d3c34;
-      --rule: #d9d9d9;
-      --bg: #ffffff;
-      --link: #0b4f8a;
+      color-scheme: dark;
+      --text: #e6e6e6;
+      --muted: #a8a8a8;
+      --accent: #8cc9b3;
+      --rule: #3a3f44;
+      --bg: #121417;
+      --link: #7fb8ff;
     }
     * { box-sizing: border-box; }
     html { font-size: 17px; }
@@ -41,6 +42,9 @@
     ol.refs { padding-left: 26px; }
     ol.refs li { margin-bottom: 10px; }
     footer { margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.85rem; }
+    @media print {
+      :root { color-scheme: light; --text: #222222; --muted: #595959; --accent: #1d3c34; --rule: #d9d9d9; --bg: #ffffff; --link: #0b4f8a; }
+    }
   </style>
 </head>
 <body>

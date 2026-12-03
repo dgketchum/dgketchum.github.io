@@ -8,12 +8,13 @@
   <title>David G. Ketchum — Curriculum Vitae</title>
   <style>
     :root {
-      --text: #222222;
-      --muted: #595959;
-      --accent: #1d3c34;
-      --rule: #d9d9d9;
-      --bg: #ffffff;
-      --link: #0b4f8a;
+      color-scheme: dark;
+      --text: #e6e6e6;
+      --muted: #a8a8a8;
+      --accent: #8cc9b3;
+      --rule: #3a3f44;
+      --bg: #121417;
+      --link: #7fb8ff;
     }
     * { box-sizing: border-box; }
     html { font-size: 17px; }
@@ -26,7 +27,7 @@
     }
     .skip-link {
       position: absolute; top: -48px; left: 0;
-      background: var(--accent); color: #fff;
+      background: var(--accent); color: var(--bg);
       padding: 8px 16px; z-index: 100; text-decoration: none;
     }
     .skip-link:focus { top: 0; }
@@ -64,6 +65,7 @@
       .contact li { display: block; margin-right: 0; }
     }
     @media print {
+      :root { color-scheme: light; --text: #222222; --muted: #595959; --accent: #1d3c34; --rule: #d9d9d9; --bg: #ffffff; --link: #0b4f8a; }
       html { font-size: 11pt; }
       .wrap { max-width: none; padding: 0; }
       nav, .skip-link, footer .print-hide { display: none; }
