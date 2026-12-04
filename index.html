@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Curriculum vitae of David G. Ketchum, Ph.D., Senior Research Hydrologist at the Montana Climate Office, University of Montana.">
+  <meta name="description" content="David G. Ketchum, Ph.D., Senior Research Hydrologist at the Montana Climate Office, University of Montana: mission, public projects, and biosketch.">
   <meta name="author" content="David G. Ketchum">
-  <title>David G. Ketchum — Curriculum Vitae</title>
+  <title>David G. Ketchum</title>
   <style>
     :root {
       color-scheme: dark;
@@ -31,7 +31,7 @@
       padding: 8px 16px; z-index: 100; text-decoration: none;
     }
     .skip-link:focus { top: 0; }
-    a { color: var(--link); }
+    a { color: var(--link); overflow-wrap: anywhere; }
     a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
     .wrap { max-width: 860px; margin: 0 auto; padding: 32px 16px 64px; }
     header { border-bottom: 2px solid var(--accent); padding-bottom: 16px; margin-bottom: 24px; }
@@ -47,15 +47,19 @@
       color: var(--accent); border-bottom: 1px solid var(--rule);
       padding-bottom: 4px; margin: 36px 0 14px;
     }
-    h3 { font-size: 1.05rem; margin: 18px 0 2px; font-weight: 600; }
+    h3 { font-size: 1.05rem; margin: 22px 0 4px; font-weight: 600; }
+    .mission { font-size: 1.15rem; line-height: 1.55; }
     .meta { color: var(--muted); font-size: 0.95rem; margin: 0 0 6px; }
+    .links { font-family: Helvetica, Arial, sans-serif; font-size: 0.88rem; margin: 0 0 8px; }
+    .links a { margin-right: 14px; white-space: nowrap; }
     p { margin: 0 0 12px; }
     ul { margin: 0 0 12px; padding-left: 22px; }
     li { margin-bottom: 4px; }
     .pubs li { margin-bottom: 10px; }
     .pubs .me { font-weight: 600; }
-    dl { margin: 0; }
-    dl div { display: grid; grid-template-columns: 5.5em 1fr; gap: 0 12px; margin-bottom: 6px; }
+    .synergy li { margin-bottom: 8px; }
+    dl { margin: 0 0 12px; }
+    dl div { display: grid; grid-template-columns: 7em 1fr; gap: 0 12px; margin-bottom: 6px; }
     dt { color: var(--muted); }
     dd { margin: 0; }
     footer { margin-top: 48px; padding-top: 12px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.85rem; }
@@ -82,203 +86,106 @@
 
 <header>
   <h1>David G. Ketchum, Ph.D.</h1>
-  <p class="role">Senior Research Hydrologist, Montana Climate Office, University of Montana</p>
+  <p class="role">Senior Research Hydrologist, Montana Climate Office, W.A. Franke College of Forestry and Conservation, University of Montana</p>
   <ul class="contact" aria-label="Contact information">
     <li>Missoula, Montana</li>
     <li><a href="mailto:david.ketchum@mso.umt.edu">david.ketchum@mso.umt.edu</a></li>
     <li><a href="https://github.com/dgketchum">github.com/dgketchum</a></li>
   </ul>
-  <nav aria-label="Sections of this CV">
+  <nav aria-label="Sections of this page">
     <ul>
-      <li><a href="#summary">Summary</a></li>
-      <li><a href="#qualifications">Qualifications</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#projects">Current Projects</a></li>
-      <li><a href="#funding">Funding</a></li>
-      <li><a href="#presentations">Presentations</a></li>
-      <li><a href="#service">Service</a></li>
+      <li><a href="#mission">Mission</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#biosketch">Biosketch</a></li>
     </ul>
   </nav>
 </header>
 
 <main id="main-content">
 
-<section aria-labelledby="summary">
-<h2 id="summary">Professional Summary</h2>
-<p>I am a hydrologist who builds observational data systems that show how agriculture uses water, and I use them to answer attribution questions that models alone cannot. My research spans the full water column of irrigated landscapes: meteorological forcing, evapotranspiration and consumptive use, soil water, and groundwater. Over ten years split among state government (Montana DNRC), federal science (USGS), and academia (University of Montana), I developed IrrMapper, the annual Landsat-resolution irrigation map of the western United States; co-authored OpenET; and built the field-scale water-balance tools Montana uses to modernize water-rights administration.</p>
-<p>My current work includes a national groundwater-level database of more than six million wells harmonized from over forty state and federal sources, a NOAA-funded kilometer-scale machine-learning meteorological analysis for fire weather, and satellite-calibrated soil-water models validated on four continents. I have published ten peer-reviewed papers and lead all phases of research, from funding and study design through analysis, publication, and technology transfer to water managers. I collaborate closely with the Desert Research Institute, NOAA, USGS, NASA, and state water agencies, and I am committed to mentoring students in hydrology and data science.</p>
-</section>
-
-<section aria-labelledby="qualifications">
-<h2 id="qualifications">Core Qualifications</h2>
-<ul>
-  <li><strong>Production machine learning for environmental prediction:</strong> graph neural networks, temporal convolutional networks, and gradient-boosted models applied to meteorological analysis, irrigation mapping, and groundwater classification. Current work includes a 1-km machine-learning meteorological analysis assimilating tens of thousands of surface stations over operational weather-model backgrounds, and IrrMapper, the annual Landsat-resolution irrigation map of the western United States (1986–present).</li>
-  <li><strong>National-scale environmental data engineering:</strong> designed and built a groundwater-level database harmonizing USGS NWIS, the National Ground-Water Monitoring Network, and more than 40 state-agency sources into a unified, versioned public product of over six million wells and nearly 200 million observations, with canonical schemas, automated well classification, and roughly 1,000 automated tests.</li>
-  <li><strong>Remote sensing analysis at scale:</strong> Landsat and Sentinel time series, the OpenET evapotranspiration ensemble, SSEBop and METRIC, and Google Earth Engine applied to irrigated extent, consumptive use, and soil moisture across the western United States, 1986 to present.</li>
-  <li><strong>Model calibration and uncertainty quantification:</strong> Bayesian and ensemble methods, including PEST++ iterative ensemble smoother calibration of field-scale soil-water-balance models against satellite evapotranspiration, evaluated at more than 160 flux-tower sites on four continents; trend detection on large observational networks using seasonal Mann-Kendall and Sen's slope statistics.</li>
-  <li><strong>Hydrologic modeling in human-impacted systems:</strong> FAO-56 dual-crop-coefficient soil water balance, groundwater recharge estimation, terrain-based water-table-depth estimation, and basin-scale integrated modeling.</li>
-  <li><strong>Scientific software engineering:</strong> open-source Python development with version control, continuous integration, automated testing, and reproducible pipelines; geospatial and array computing (GDAL, rasterio, xarray, PostGIS) on high-performance and cloud infrastructure.</li>
-  <li><strong>Leadership of the full research cycle:</strong> ten peer-reviewed publications; funding from NOAA NIDIS and NSF; study design, analysis, publication, and public release of data and software.</li>
-  <li><strong>Technology transfer to water management:</strong> moved remote-sensing consumptive-use methods into Montana water-rights administration; statewide water-use reporting to USGS and the Western States Water Council; presentations to stakeholders, state agencies, and federal program managers.</li>
-  <li><strong>Sustained collaboration</strong> with the Desert Research Institute, NOAA, USGS, NASA, and state water agencies on water-use, drought, and meteorological data systems.</li>
-  <li><strong>Mentoring</strong> students and early-career staff in hydrology, geospatial data science, and machine learning.</li>
-</ul>
-</section>
-
-<section aria-labelledby="education">
-<h2 id="education">Education</h2>
-<h3>Ph.D., Systems Ecology, University of Montana, Missoula, MT</h3>
-<p class="meta">May 2023</p>
-<p>Dissertation: <em>Irrigation in the Western United States: Occurrence, Impacts, and Sustainability</em>. Committee: Kelsey Jencso (advisor), Justin Huntington, John Kimball, Douglas Brinkerhoff, Marco Maneta.</p>
-
-<h3>M.S., Hydrology, New Mexico Institute of Mining and Technology, Socorro, NM</h3>
-<p class="meta">December 2016</p>
-<p>Thesis: <em>High Resolution Estimates of Groundwater Recharge for the Entire State of New Mexico Using a Soil-Water-Balance Model</em>.</p>
-
-<h3>B.A., Geography, Western Washington University, Bellingham, WA</h3>
-<p class="meta">June 2007</p>
-</section>
-
-<section aria-labelledby="experience">
-<h2 id="experience">Professional Experience</h2>
-
-<h3>Senior Research Hydrologist, Montana Climate Office, University of Montana</h3>
-<p class="meta">Missoula, MT · June 2025 – present</p>
-<ul>
-  <li>Design and build a national groundwater-level database of more than six million wells and nearly 200 million observations, harmonizing USGS NWIS, the National Ground-Water Monitoring Network, and more than 40 state-agency sources into an analysis-ready public product with automated aquifer-confinement classification, well-use classification, and trend statistics.</li>
-  <li>Lead development of a 1-km machine-learning meteorological analysis for the western United States, assimilating tens of thousands of surface stations with graph neural networks over operational NWP backgrounds; funded by NOAA NIDIS for Montana fire-weather application.</li>
-  <li>Develop SWIM, an open-source remote-sensing-calibrated soil water balance model for field-scale consumptive-use estimation, calibrated against the OpenET ensemble and evaluated at more than 160 flux-tower sites on four continents, in collaboration with the Desert Research Institute.</li>
-  <li>Develop terrain-based water table depth estimation methods fusing high-resolution terrain analysis with groundwater observations to quantify shallow-groundwater contributions to agricultural evapotranspiration.</li>
-  <li>Disseminate findings through peer-reviewed publications, public data and software releases, and presentations to collaborators, program managers, and stakeholders.</li>
-  <li>Mentor students and early-career staff in hydrologic data science.</li>
-</ul>
-
-<h3>Hydrologist, U.S. Geological Survey, Wyoming-Montana Water Science Center</h3>
-<p class="meta">Helena, MT · April 2024 – September 2025</p>
-<ul>
-  <li>Integrated modern remote-sensing-based evapotranspiration methods into transboundary water appropriation efforts through analysis of state-of-the-art algorithms and trends in land use and water use.</li>
-  <li>Analyzed gridded meteorological forcing data (PRISM, GridMET, Daymet, CONUS404, NLDAS-2) at tens of thousands of weather stations.</li>
-  <li>Initiated new studies on water use, including study design and analysis of hydrologic and water-quality data in the Clark Fork basin of Montana.</li>
-  <li>Developed new water-use modeling tools using remote sensing and advanced model parameterization techniques.</li>
-  <li>Developed a graph neural network system to estimate high-resolution gridded atmospheric demand.</li>
-</ul>
-
-<h3>Hydrologist III, Montana Department of Natural Resources and Conservation, Water Science Bureau</h3>
-<p class="meta">Helena, MT · January 2017 – April 2024</p>
-<ul>
-  <li>Integrated remote-sensing-based methods into DNRC water-rights administration through presentations to stakeholders and leadership, policy advocacy, and funding efforts.</li>
-  <li>Developed and reported statewide agricultural water use to national water information centers (USGS; Western States Water Council WaDE).</li>
-  <li>Led software design and analysis of overall irrigation efficiency in 14 irrigation districts using hydrological, remote sensing, and geospatial data.</li>
-  <li>Developed hydrological modeling tools integrating management systems, remote sensing, and hydrological models, including the Montana Integrated Hydrological Modeling System.</li>
-  <li>Collaborated with NASA, USDA, USGS, and the Desert Research Institute to produce best-available geospatial data on Montana's irrigated landscape.</li>
-  <li>Coordinated with counterparts in Idaho, Oregon, and Wyoming to share water-resources data, and with the Montana Climate Office on student internships and research.</li>
-</ul>
-
-<h3>NSF NRT Fellow and Research Assistant, University of Montana</h3>
-<p class="meta">Missoula, MT · August 2017 – May 2023</p>
-<ul>
-  <li>Developed new knowledge on the occurrence, distribution, and intensity of irrigation, its impacts on streamflow, and its behavior during drought in the western United States.</li>
-  <li>Developed and tested machine- and deep-learning approaches to classify irrigation status, irrigation equipment type, and intensity of irrigated-land evapotranspiration across the eleven western states.</li>
-  <li>Researched hundreds of rivers' response to irrigation and climate change using Bayesian modeling of impacts and trends.</li>
-  <li>Presented at professional meetings (four contributed talks, four invited workshop talks, one poster) and published four peer-reviewed articles during the fellowship.</li>
-  <li>Mentored four undergraduate and three graduate students in remote sensing and hydrologic data analysis.</li>
-</ul>
-
-<h3>Research Assistant, New Mexico Institute of Mining and Technology</h3>
-<p class="meta">Socorro, NM · September 2014 – December 2016</p>
-<ul>
-  <li>Developed distributed soil-water-balance estimates of groundwater recharge for New Mexico, contributing results to the New Mexico Dynamic Statewide Water Budget model.</li>
-  <li>Developed and tested open-source geospatial modeling software in Python to model soil water dynamics at high resolution using remote sensing.</li>
-  <li>Collaborated with New Mexico State University and the New Mexico Bureau of Geology and Mineral Resources on statewide water-resources data.</li>
-</ul>
-
-<h3>Student Intern, U.S. Army Corps of Engineers</h3>
-<p class="meta">June 2016 – September 2016</p>
-<ul>
-  <li>Developed applications of the Gridded Surface-Subsurface Hydrological Analysis (GSSHA) model and open-source Python tools to acquire and prepare stream-gage and distributed data for modeling.</li>
-</ul>
-</section>
-
-<section aria-labelledby="publications">
-<h2 id="publications">Refereed Journal Articles</h2>
-<p class="meta">Google Scholar, August 2026: 687 citations, h-index 9.</p>
-<ol class="pubs" reversed>
-  <li>Johnson, M., Ballantyne, A., Graham, J., Holden, Z., Hoylman, Z., Jencso, K., <span class="me">Ketchum, D.</span>, et al. (2025). An ecosystem resilience index that integrates measures of vegetation function, structure, and composition. <em>Ecological Indicators</em>, 171, 113076.</li>
-  <li><span class="me">Ketchum, D.</span>, Hoylman, Z. H., Brinkerhoff, D., Huntington, J., Maneta, M. P., Kimball, J., &amp; Jencso, K. (2024). Irrigation response to drought in the Western United States, 1987–2021. <em>JAWRA Journal of the American Water Resources Association</em>, 60(2), 603–619.</li>
-  <li>Du, J., Kimball, J. S., Jencso, K., Hoylman, Z., Brust, C., <span class="me">Ketchum, D.</span>, et al. (2024). Machine-learning based multi-layer soil moisture forecasts: an application case study of the Montana 2017 flash drought. <em>Water Resources Research</em>, 60(10), e2023WR036973.</li>
-  <li>Donnelly, J. P., Jencso, K., Kimball, J. S., Moore, J. N., <span class="me">Ketchum, D.</span>, Collins, D. P., &amp; Naugle, D. E. (2024). Beneficial 'inefficiencies' of western ranching: flood-irrigated hay production sustains wetland systems by mimicking historic hydrologic processes. <em>Agriculture, Ecosystems &amp; Environment</em>, 370, 109051.</li>
-  <li>Hoylman, Z. H., Holden, Z., Bocinsky, R. K., <span class="me">Ketchum, D.</span>, Swanson, A., &amp; Jencso, K. (2024). Optimizing drought assessment for soil moisture deficits. <em>Water Resources Research</em>, 60(6), e2023WR036087.</li>
-  <li><span class="me">Ketchum, D.</span>, Hoylman, Z. H., Huntington, J., Brinkerhoff, D., &amp; Jencso, K. G. (2023). Irrigation intensification impacts sustainability of streamflow in the Western United States. <em>Communications Earth &amp; Environment</em>, 4(1), 479.</li>
-  <li>Melton, F. S., Huntington, J., Grimm, R., Herring, J., Hall, M., Rollison, D., <span class="me">Ketchum, D.</span>, et al. (2022). OpenET: filling a critical data gap in water management for the western United States. <em>JAWRA Journal of the American Water Resources Association</em>, 58(6), 971–994.</li>
-  <li>Colligan, T., <span class="me">Ketchum, D.</span>, Brinkerhoff, D., &amp; Maneta, M. (2022). A deep learning approach to mapping irrigation using Landsat: IrrMapper U-Net. <em>IEEE Transactions on Geoscience and Remote Sensing</em>, 60, 1–11.</li>
-  <li><span class="me">Ketchum, D.</span>, Jencso, K., Maneta, M. P., Melton, F., Jones, M. O., &amp; Huntington, J. (2020). IrrMapper: a machine learning approach for high resolution mapping of irrigated agriculture across the Western US. <em>Remote Sensing</em>, 12(14), 2328.</li>
-  <li>Lurtz, M. R., Morrison, R. R., Gates, T. K., Senay, G. B., Bhaskar, A. S., &amp; <span class="me">Ketchum, D. G.</span> (2020). Relationships between riparian evapotranspiration and groundwater depth along a semiarid irrigated river valley. <em>Hydrological Processes</em>, 34(8), 1714–1727.</li>
-</ol>
+<section aria-labelledby="mission">
+<h2 id="mission">Mission</h2>
+<p class="mission">I build open data systems that show how water moves through working landscapes in the western United States: the weather that drives evaporative demand, the water that crops use, the water left in the soil, and the groundwater beneath. My aim is to make these records accurate enough for science and accessible enough for the water managers, producers, and communities who make drought decisions every season.</p>
 </section>
 
 <section aria-labelledby="projects">
-<h2 id="projects">Current Projects</h2>
-<ul>
-  <li><strong>Kilometer-scale machine-learning meteorological analysis</strong> for Montana fire weather, assimilating surface-station networks over operational NWP backgrounds. NOAA National Integrated Drought Information System (NIDIS).</li>
-  <li><strong>Crop evapotranspiration, consumptive use, and open-water evaporation inventories for New Mexico.</strong> New Mexico Office of the State Engineer and Interstate Stream Commission, with the Desert Research Institute and OpenET. Co-PI.</li>
-  <li><strong>OSIRIS: next-generation operational irrigation status mapping and reporting</strong> for water resource agencies. NASA, with the University of Oklahoma.</li>
-  <li><strong>Nevada Water Initiative</strong> groundwater and water-use data systems. Desert Research Institute.</li>
-  <li><strong>SWIM soil-water-balance inverse modeling with remote sensing</strong>, Tongue River Basin. Montana Department of Natural Resources and Conservation.</li>
-  <li><strong>National groundwater-level database</strong> harmonizing federal and state monitoring records for agricultural water-use research.</li>
+<h2 id="projects">Public Projects</h2>
+
+<h3>SWAP: daily soil water potential at 9 km</h3>
+<p>Daily soil water potential over the conterminous United States, April 2015 through August 2026, learned directly from SMAP soil moisture and paired laboratory and in-situ retention observations, with no retention-curve inversion. Presented at the AGU Annual Meeting 2026.</p>
+<p class="links"><a href="swap/">Project page</a><a href="https://doi.org/10.5281/zenodo.24790087">Data (Zenodo)</a><a href="https://github.com/dgketchum/swap-stress">Code</a></p>
+
+<h3>IrrMapper: irrigated lands of the western United States</h3>
+<p>Annual 30 m maps of irrigated agriculture across the eleven western states, 1985 to present, from Random Forest classification of Landsat imagery in Google Earth Engine. Published in the Earth Engine public data catalog and used in OpenET.</p>
+<p class="links"><a href="https://developers.google.com/earth-engine/datasets/catalog/UMT_Climate_IrrMapper_RF_v1_2">Data (Earth Engine)</a><a href="https://github.com/dgketchum/EEMapper">Code</a><a href="https://doi.org/10.3390/rs12142328">Paper (2020)</a><a href="https://github.com/dgketchum/IrrMapper">Deep learning code</a><a href="https://doi.org/10.1109/TGRS.2022.3175635">U-Net paper (2022)</a></p>
+
+<h3>SWIM-RS: field-scale soil water balance from remote sensing</h3>
+<p>An open-source toolkit for field-scale soil water balance and consumptive use. It drives an FAO-56 dual crop coefficient model with Landsat and Sentinel observations and gridded meteorology, and calibrates each field against satellite evapotranspiration with the PEST++ iterative ensemble smoother. All it needs is a shapefile of fields.</p>
+<p class="links"><a href="https://github.com/dgketchum/swim-rs">Code</a><a href="https://swim-rs.readthedocs.io/en/latest/">Documentation</a></p>
+
+<h3>OpenET</h3>
+<p>Satellite evapotranspiration for water management across the western United States. I am the University of Montana representative on the OpenET team, lead the agricultural field-boundary processing pipeline, and contribute IrrMapper irrigation mapping.</p>
+<p class="links"><a href="https://openetdata.org/">OpenET</a><a href="https://doi.org/10.1111/1752-1688.12956">Paper (2022)</a><a href="https://etdata.org/team/dr-david-ketchum/">Team page</a></p>
+
+<h3>Irrigation, drought, and streamflow in the West</h3>
+<p>How irrigation has intensified across the western United States, what that intensification has done to streamflow, and how irrigated lands respond to drought, 1987 to 2021.</p>
+<p class="links"><a href="https://doi.org/10.1038/s43247-023-01152-2">Streamflow paper (2023)</a><a href="https://doi.org/10.1111/1752-1688.13190">Drought paper (2024)</a></p>
+
+<h3>handily: terrain, streams, and irrigated fields</h3>
+<p>A geospatial workflow that derives relative-elevation terrain products, classifies irrigated fields by their stream context, and partitions field evapotranspiration into precipitation, groundwater and soil moisture, and irrigation components. In development.</p>
+<p class="links"><a href="https://github.com/dgketchum/handily">Code</a></p>
+
+<h3>Earlier open-source tools</h3>
+<p><a href="https://github.com/dgketchum/Landsat578">Landsat578</a> and <a href="https://github.com/dgketchum/satellite_image">satellite_image</a> find, download, and process Landsat data in Python. <a href="https://github.com/dgketchum/etrm">ETRM</a>, the EvapoTranspiration and Recharge Model, estimated groundwater recharge for all of New Mexico.</p>
+</section>
+
+<section aria-labelledby="biosketch">
+<h2 id="biosketch">Biosketch</h2>
+
+<h3>Education and Training</h3>
+<dl>
+  <div><dt>Ph.D., 2023</dt><dd>Systems Ecology, University of Montana, Missoula</dd></div>
+  <div><dt>M.S., 2016</dt><dd>Hydrology, New Mexico Tech, Socorro</dd></div>
+  <div><dt>B.A., 2007</dt><dd>Geography, Western Washington University, Bellingham</dd></div>
+</dl>
+
+<h3>Research and Professional Experience</h3>
+<dl>
+  <div><dt>2025–</dt><dd><em>Senior Research Hydrologist</em>, Montana Climate Office, University of Montana</dd></div>
+  <div><dt>2024–2025</dt><dd><em>Hydrologist</em>, WY-MT Water Science Center, United States Geological Survey</dd></div>
+  <div><dt>2017–2024</dt><dd><em>Hydrologist</em>, Montana Department of Natural Resources and Conservation</dd></div>
+  <div><dt>2017–2023</dt><dd><em>NSF Graduate Research Fellow</em>, Dept. of Forestry Management, University of Montana</dd></div>
+  <div><dt>2014–2016</dt><dd><em>Research Assistant</em>, Dept. of Earth and Env. Science, New Mexico Tech</dd></div>
+</dl>
+
+<h3>Publications</h3>
+<ol class="pubs" reversed>
+  <li>Johnson, M., Ballantyne, A., Graham, J., Holden, Z., Hoylman, Z., Jencso, K., <span class="me">Ketchum, D.</span>, et al. (2025). An ecosystem resilience index that integrates measures of vegetation function, structure, and composition. <em>Ecological Indicators</em>, 171, 113076. <a href="https://doi.org/10.1016/j.ecolind.2025.113076">doi</a></li>
+  <li><span class="me">Ketchum, D.</span>, Hoylman, Z. H., Brinkerhoff, D., Huntington, J., Maneta, M. P., Kimball, J., &amp; Jencso, K. (2024). Irrigation response to drought in the Western United States, 1987–2021. <em>JAWRA Journal of the American Water Resources Association</em>, 60(2), 603–619. <a href="https://doi.org/10.1111/1752-1688.13190">doi</a></li>
+  <li>Du, J., Kimball, J. S., Jencso, K., Hoylman, Z., Brust, C., <span class="me">Ketchum, D.</span>, et al. (2024). Machine-learning based multi-layer soil moisture forecasts: an application case study of the Montana 2017 flash drought. <em>Water Resources Research</em>, 60(10), e2023WR036973. <a href="https://doi.org/10.1029/2023WR036973">doi</a></li>
+  <li>Donnelly, J. P., Jencso, K., Kimball, J. S., Moore, J. N., <span class="me">Ketchum, D.</span>, Collins, D. P., &amp; Naugle, D. E. (2024). Beneficial 'inefficiencies' of western ranching: flood-irrigated hay production sustains wetland systems by mimicking historic hydrologic processes. <em>Agriculture, Ecosystems &amp; Environment</em>, 370, 109051. <a href="https://doi.org/10.1016/j.agee.2024.109051">doi</a></li>
+  <li>Hoylman, Z. H., Holden, Z., Bocinsky, R. K., <span class="me">Ketchum, D.</span>, Swanson, A., &amp; Jencso, K. (2024). Optimizing drought assessment for soil moisture deficits. <em>Water Resources Research</em>, 60(6), e2023WR036087. <a href="https://doi.org/10.1029/2023WR036087">doi</a></li>
+  <li><span class="me">Ketchum, D.</span>, Hoylman, Z. H., Huntington, J., Brinkerhoff, D., &amp; Jencso, K. G. (2023). Irrigation intensification impacts sustainability of streamflow in the Western United States. <em>Communications Earth &amp; Environment</em>, 4(1), 479. <a href="https://doi.org/10.1038/s43247-023-01152-2">doi</a></li>
+  <li>Melton, F. S., Huntington, J., Grimm, R., Herring, J., Hall, M., Rollison, D., <span class="me">Ketchum, D.</span>, et al. (2022). OpenET: filling a critical data gap in water management for the western United States. <em>JAWRA Journal of the American Water Resources Association</em>, 58(6), 971–994. <a href="https://doi.org/10.1111/1752-1688.12956">doi</a></li>
+  <li>Colligan, T., <span class="me">Ketchum, D.</span>, Brinkerhoff, D., &amp; Maneta, M. (2022). A deep learning approach to mapping irrigation using Landsat: IrrMapper U-Net. <em>IEEE Transactions on Geoscience and Remote Sensing</em>, 60, 1–11. <a href="https://doi.org/10.1109/TGRS.2022.3175635">doi</a></li>
+  <li><span class="me">Ketchum, D.</span>, Jencso, K., Maneta, M. P., Melton, F., Jones, M. O., &amp; Huntington, J. (2020). IrrMapper: a machine learning approach for high resolution mapping of irrigated agriculture across the Western US. <em>Remote Sensing</em>, 12(14), 2328. <a href="https://doi.org/10.3390/rs12142328">doi</a></li>
+  <li>Lurtz, M. R., Morrison, R. R., Gates, T. K., Senay, G. B., Bhaskar, A. S., &amp; <span class="me">Ketchum, D. G.</span> (2020). Relationships between riparian evapotranspiration and groundwater depth along a semiarid irrigated river valley. <em>Hydrological Processes</em>, 34(8), 1714–1727. <a href="https://doi.org/10.1002/hyp.13712">doi</a></li>
+</ol>
+
+<h3>Synergistic Activities</h3>
+<ul class="synergy">
+  <li>Over 20 presentations delivered at professional meetings, water resources interest groups, and to the general public.</li>
+  <li>Author of several open-source software packages, including the <em>Landsat578</em> and <em>satellite_image</em> packages for finding, downloading, and processing Landsat satellite data in Python.</li>
+  <li>Designed and built DADS, the Data Assimilation and Downscaling System, a learned data assimilation approach that produces a 1 km hourly analysis of surface meteorology over the conterminous United States, including the observation feature datasets, the graph, the models, and the serving and validation code. Operates the production arrays on the campus Slurm cluster and leads Tasks 3 and 4 of MT RIDR, the DADS system and the fire-weather wind risk products built from it.</li>
+  <li>Peer reviewer for Earth System Science Data, Journal of Open Source Software, Nature Water, Scientific Reports, and Water Resources Research.</li>
+  <li>Member of the American Water Resources Association and American Geophysical Union.</li>
 </ul>
-</section>
-
-<section aria-labelledby="funding">
-<h2 id="funding">Grants, Fellowships, and Awards</h2>
-<dl>
-  <div><dt>2026</dt><dd>NOAA National Integrated Drought Information System (NIDIS), 1-km fire-weather meteorology for Montana.</dd></div>
-  <div><dt>2017</dt><dd>NSF Food-Energy-Water Nexus National Research Traineeship Fellowship.</dd></div>
-  <div><dt>2014</dt><dd>New Mexico Geological Society Field Study Grant.</dd></div>
-</dl>
-</section>
-
-<section aria-labelledby="presentations">
-<h2 id="presentations">Presentations</h2>
-<h3>Invited talks</h3>
-<dl>
-  <div><dt>2020</dt><dd>NASA HARVEST / USDA Emerging Technologies Workshop, University of Maryland, College Park, MD.</dd></div>
-  <div><dt>2019</dt><dd>USGS Water Information Management Systems Workshop, Fort Collins, CO.</dd></div>
-  <div><dt>2019</dt><dd>Desert Research Institute, University of Nevada, Reno, NV.</dd></div>
-  <div><dt>2017</dt><dd>North Central Climate Science Center Evapotranspiration Workshop, Colorado State University, Fort Collins, CO.</dd></div>
-</dl>
-<h3>Contributed presentations</h3>
-<dl>
-  <div><dt>2024</dt><dd>American Water Resources Association, Montana Chapter, Whitefish, MT.</dd></div>
-  <div><dt>2022</dt><dd>American Water Resources Association, Montana Chapter, Butte, MT.</dd></div>
-  <div><dt>2019</dt><dd>American Geophysical Union Fall Meeting, San Francisco, CA.</dd></div>
-  <div><dt>2019</dt><dd>American Water Resources Association, Montana Chapter, Rock Creek, MT.</dd></div>
-  <div><dt>2015</dt><dd>Geological Society of America Annual Meeting, Baltimore, MD (poster).</dd></div>
-</dl>
-</section>
-
-<section aria-labelledby="service">
-<h2 id="service">Service and Membership</h2>
-<h3>Peer review</h3>
-<p>Earth System Science Data; Journal of Open Source Software; Nature Water; Scientific Reports; Water Resources Research.</p>
-<h3>Consortium and working-group roles</h3>
-<p>OpenET Consortium team member, University of Montana representative: leads the agricultural field-boundary processing pipeline and contributes IrrMapper irrigation mapping (<a href="https://etdata.org/team/dr-david-ketchum/">etdata.org</a>).</p>
-<h3>Graduate committees</h3>
-<ul>
-  <li>Carli Beisel, M.S. Hydrologic Sciences, Department of Geosciences, Boise State University, 2025. Thesis: <em>Quantifying the Impacts of Land Use and Land Cover Change on Urbanizing Agricultural Systems</em> (chair: James McNamara). Supervisory committee member; defended April 11, 2025. <a href="https://scholarworks.boisestate.edu/td/2393/">ScholarWorks</a>.</li>
-  <li>Madeleine Mary Festin, M.S. Geosciences, University of Montana, 2026. Thesis: <em>Geodetic Investigation of Evapotranspiration and Mountain Front Recharge in the Sierra Nevada and Central Valley</em> (chair: Payton Gardner). Committee member. <a href="https://scholarworks.umt.edu/etd/12658/">ScholarWorks</a>.</li>
-</ul>
-<h3>Professional membership</h3>
-<p>American Water Resources Association; American Geophysical Union.</p>
-<h3>References</h3>
-<p>Available on request.</p>
 </section>
 
 </main>
 
 <footer>
-  <p>Last updated October 2026. <span class="print-hide">Use your browser's print function to save this page as a PDF.</span></p>
+  <p>Full CV available on request. Last updated December 2026. <span class="print-hide">Use your browser's print function to save this page as a PDF.</span></p>
 </footer>
 
 </div>
